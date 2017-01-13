@@ -54,12 +54,12 @@ There are several different boards produced, we need the one with no extra space
 [[/images/5.jpg]]
 
 ## Touch buttons
-I find touch buttons the easiest decently-looking controlling element for DIY. The TTP224 4 Channel board costs 0.60USD on aliexpress.
+I find touch buttons the easiest decently-looking controlling element for DIY. The TTP224 4-Channel board costs 0.60USD on aliexpress. The board is connected to 4 digital inputs of arduino, powered by 3.3V.
 
-The four touch pad are made of regular black M3 bolts for a few cents.
+The four touch pads are made of standard Allen (hex) key black M3 bolts  for a few cents.
 
 ## Volume Pot
-Any 1 - 5kOhm linear potentiometer with an appropriate knob.
+Any 1-5kOhm linear potentiometer with an appropriate knob. The pot acts as voltage divider, with analog input of arduino measuring the current value.
 
 ## Arduino
 Common chinese clone Arduino Mini Pro 5V (!) running at 3.3V (1.5 USD incl. shipping). The 5V Arduino Mini Pro is clocked at 16 MHz (while the 3.3V version at 8MHz). We need maximum performance for fast TFT refresh - the 5V arduino runs just fine at 3.3V.
