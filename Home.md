@@ -30,7 +30,7 @@ I have had several Tripath amps and always liked their sound for the price. The 
 
 [[/images/7.jpg]]
 
-[Hi-res picture](/images/7-orig.jpg)
+[Hi-res picture](https://github.com/pavhofman/plabs-player/wiki/images/7-orig.jpg)
 
 Ebay offers several variants of the amp, I prefer the one with 8 caps by side.
 
@@ -41,7 +41,7 @@ The drive just fits into the upper half of the metal cover.
 
 [[/images/8.jpg]]
 
-[Hi-res picture](/images/8-orig.jpg)
+[Hi-res picture](https://github.com/pavhofman/plabs-player/wiki/images/8-orig.jpg)
 
 Either IDE or SATA will do, with corresponding USB adapter. The IDE drive with USB adapter costs approx. 12USD incl. shipping.
 
