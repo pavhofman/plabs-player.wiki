@@ -1,4 +1,3 @@
-# Thin-Client PC
 FS Futro S450/S550/S550-2, available in large quantities on Ebay for about 15 EUR incl. shipping.
 
 The great power-consumption comparison for various thin clients [[https://gothian.wordpress.com/leistungsvergleich/leistungsvergleich-linux/]] reveals this particular model does not have the lowest power consumption among the generally available thin clients. But there are other criteria:
