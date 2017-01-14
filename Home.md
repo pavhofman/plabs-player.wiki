@@ -5,24 +5,14 @@ The device is turned off/on by the PC power button configured to suspend to RAM/
 
 For now the device has no remote control.
 
-The PC is fitted with:
-* Class-T amp (powered by another PSU) <- internal soundcard line-out -> Speaker delay circuit -> speaker terminals
-* slimline CD/DVD drive with SATA(IDE)/USB adapter -> internal USB header
-* 1.8" TFT LCD -> Arduino SPI
-* 4 touch buttons for control -> TTP224 board -> Arduino digital pins
-* Volume pot -> Arduino analog input
-* Arduino board -> Serial port -> MAX3232 adapters -> RS232 port internal header
-
 [[/images/3.jpg]]
-
-# Main Components
-* [Thin-Client PC](Thin-Client-PC)
-* [Class-T Amplifier TK2050](Class-T-Amplifier-TK2050)
-* [Slimline CD/DVD drive](Slimline-CD-DVD-drive)
-* [1.8" 160x128 TFT LCD](1.8"-160x128-TFT-LCD-with-ST7735-controller)
-* [4 Touch Buttons](Touch-Buttons)
-* [Volume Pot](Volume-Pot)
-* [Arduino](Arduino)
+* [Thin-Client PC](Thin-Client-PC) Futro S450/550 fitted with:
+* [Class-T Amplifier TK2050](Class-T-Amplifier-TK2050) (powered by another PSU) <- internal soundcard line-out -> Speaker delay circuit -> speaker terminals
+* [Slimline CD/DVD drive](Slimline-CD-DVD-drive) with SATA(IDE)/USB adapter -> internal USB header
+* [1.8" 160x128 TFT LCD](1.8"-160x128-TFT-LCD-with-ST7735-controller) -> Arduino SPI
+* [4 Touch Buttons](Touch-Buttons) for control -> TTP224 board -> Arduino digital pins
+* [Volume Pot](Volume-Pot) -> Arduino analog input
+* [Arduino](Arduino) -> Serial port -> MAX3232 adapters -> RS232 port internal header
 * [3.3V <-> RS232 Converter](RS232-Converter)
 * [Speaker Delay Circuit](Speaker-Delay-Circuit)
 * [External Relay-Activated Power Supply for the Amp](External-Relay-Activated-Power-Supply-for-the-Amp)
