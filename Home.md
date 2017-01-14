@@ -55,6 +55,8 @@ There are several different boards produced, we need the one with no extra space
 
 [[/images/5.jpg]]
 
+[[/images/2.jpg]]
+
 ## Touch Buttons
 I find touch buttons the easiest decently-looking controlling element for DIY. The TTP224 4-channel board costs 0.60USD on aliexpress. The board is connected to 4 digital inputs of arduino, powered by 3.3V.
 
