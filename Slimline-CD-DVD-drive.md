@@ -1,4 +1,3 @@
-# Slimline CD/DVD drive
 The drive just fits into the upper half of the metal cover.
 
 [[/images/4.jpg]]
