@@ -1,4 +1,3 @@
-# Class-T Amplifier TK2050
 I have had several Tripath amps and always liked their sound for the price. The TK2050 from ebay for about 15 USD incl. shipping just fits the case perfectly:
 
 [[/images/7.jpg]]
