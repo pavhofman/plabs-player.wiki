@@ -15,3 +15,5 @@ The front side is mounted using two flat brackets. The surface between the brack
 The back side is mounted with L-shaped brackets to speaker speaker terminal bolts. The L-shaped brackets are isolated from the board using plastic bolts and isolating the board surface beneath the brackets with the electric tape.
 
 [[/images/amp2.jpg]]
+
+The original input terminals of the amp are not used, a right angle pin header is soldered into the prepared volume pot holes instead.
