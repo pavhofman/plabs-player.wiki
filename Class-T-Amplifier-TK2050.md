@@ -6,3 +6,12 @@ I have had several Tripath amps and always liked their sound for the price. The 
 
 Ebay offers several variants of the amp, I prefer the one with 8 caps by side.
 
+The amp is mounted isolated from the PC case, using plastic bolts M3.
+
+The front side is mounted using two flat brackets. The surface between the brackets and the original distance nuts is isolated with multiple layers of eletric tape, fastened with plastic bolt.
+
+[[/images/amp1.jpg]]
+
+The back side is mounted with L-shaped brackets to speaker speaker terminal bolts. The L-shaped brackets are isolated from the board using plastic bolts and isolating the board surface beneath the brackets with the electric tape.
+
+[[/images/amp2.jpg]]
