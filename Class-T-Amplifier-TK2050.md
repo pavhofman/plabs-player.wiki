@@ -17,3 +17,5 @@ The back side is mounted with L-shaped brackets to speaker speaker terminal bolt
 [[/images/amp2.jpg]]
 
 The original input terminals of the amp are not used, a right angle pin header is soldered into the prepared volume pot holes instead.
+
+The power terminals on the amp are desoldered and power wires soldered instead, leading to the external PSU socket in the PCI-hole bracket.
