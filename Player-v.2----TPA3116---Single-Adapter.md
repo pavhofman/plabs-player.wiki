@@ -1,3 +1,4 @@
+Image names explain meaning
 [[/images/TPA3116/balanced-amp.png]]
 [[/images/TPA3116/futro_TPA3116.jpg]]
 
