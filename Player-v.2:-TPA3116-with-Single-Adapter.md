@@ -1,6 +1,9 @@
-Image names explain meaning
+
 [[/images/TPA3116/balanced-amp.png]]
 [[/images/TPA3116/futro_TPA3116.jpg]]
+
+* 0dBFS = just above amp limitation (-1dB, > 20W/8ohm)
+* Image names explain meaning
 
 no_signal/short-circuit-cable.png
 [[/images/TPA3116/no_signal/short-circuit-cable.png]]
